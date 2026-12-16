@@ -1,0 +1,16 @@
+[package]
+name = "wasmite"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A WebAssembly runtime: binary decoder and interpreter, growing into a JIT with WASI."
+repository = "https://github.com/yakupmrt7/wasmite"
+rust-version = "1.82"
+
+[dependencies]
+
+[dev-dependencies]
+wat = "1"
+
+[profile.release]
+debug = 1
